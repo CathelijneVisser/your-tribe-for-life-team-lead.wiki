@@ -1,5 +1,3 @@
-Kampvuursessie
-
 We hebben met de hele groep waarmee we de teamlead doen in de squad van Krijn gezeten. We hebben het gehad over hoe wij het zelf vonden gaan en daarna hebben we elkaar tips en tops gegeven. 
 
 ## Feedback
